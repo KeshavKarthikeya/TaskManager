@@ -1,0 +1,41 @@
+/* ── Light Theme ── */
+:root,
+[data-theme="light"] {
+    --bg:          #f5f5f5;
+    --card-bg:     #ffffff;
+    --input-bg:    #f0f0f0;
+    --input-focus: #e8e8e8;
+    --btn-bg:      #f0f0f0;
+    --btn-hover:   #e8e8e8;
+    --track-bg:    #e8e8e8;
+    --check-bg:    #e0e0e0;
+    --divider:     #eeeeee;
+    --text:        #1a1a1a;
+    --accent:      #ff5945;
+}
+
+/* ── Dark Theme ── */
+[data-theme="dark"] {
+    --bg:          #181818;
+    --card-bg:     #222222;
+    --input-bg:    #2a2a2a;
+    --input-focus: #333333;
+    --btn-bg:      #2a2a2a;
+    --btn-hover:   #333333;
+    --track-bg:    #333333;
+    --check-bg:    #3a3a3a;
+    --divider:     #2e2e2e;
+    --text:        #f0f0f0;
+    --accent:      #ff5945;
+}
+
+/* Apply base */
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--track-bg); border-radius: 999px; }
