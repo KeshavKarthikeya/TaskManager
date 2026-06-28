@@ -26,7 +26,10 @@ const UI = {
 
         const bar  = document.getElementById('progressBar');
         const text = document.getElementById('progressPct');
-        if (bar)  bar.style.width  = pct + '%';
+        if (bar) {
+            bar.style.width = pct + '%';
+            bar.setAttribute('aria-valuenow', pct); // Fix #14: keep ARIA in sync
+        }
         if (text) text.textContent = pct + '%';
     },
 

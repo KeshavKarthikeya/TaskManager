@@ -65,7 +65,6 @@ All task data is stored locally using the browser's localStorage, ensuring persi
 ```text
 TaskManager/
 ├── index.html
-├── docs.html
 │
 ├── css/
 │   ├── style.css
